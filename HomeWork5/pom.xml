@@ -9,7 +9,7 @@
         <version>0.0.1-SNAPSHOT</version>
     </parent>
 
-    <artifactId>homework2</artifactId>
+    <artifactId>HomeWork5</artifactId>
 
     <properties>
         <maven.compiler.source>26</maven.compiler.source>
